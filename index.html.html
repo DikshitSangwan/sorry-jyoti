@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I'm Sorry My Love</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffd1dc, #e0c3fc);
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      color: #b30059;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 20px auto;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #800040;
+      margin-bottom: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 25px;
+      margin: 20px 0;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: '❤ ';
+      color: #e60073;
+    }
+    button {
+      display: block;
+      margin: 40px auto 0;
+      padding: 15px 35px;
+      font-size: 1.2rem;
+      background: linear-gradient(135deg, #ff4d88, #b30059);
+      color: white;
+      border: none;
+      border-radius: 40px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+    }
+    button:active {
+      transform: scale(0.95);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    button:hover {
+      background: #b30059;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+      color: #ff4d88;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-110vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <header>
+    <div>
+      <h1>I'm Sorry, Jyoti Nagvanshi 💔</h1>
+      <p>I never meant to hurt you, Jyoti. Please read this knowing it comes straight from my heart.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>From My Heart</h2>
+    <div class="card">
+      <p>
+        Jyoti, I am truly sorry for the pain I caused you. I know my actions or words hurt you,
+        and that is something I deeply regret. You mean so much to me, and seeing you sad
+        because of me breaks my heart.
+      </p>
+      <p>
+        Please know that I value you, your feelings, and our relationship more than anything.
+        I promise to learn from my mistakes and become better for you.
+      </p>
+      <hr />
+      <p style="font-style: italic; color: #800040;">
+        "Narazgi ka haq sirf unhe hota hai,<br>
+        Jinse rishta dil se hota hai.<br>
+        Agar maine tumhe dukh diya hai Jyoti,<br>
+        Toh maafi bhi sirf tumse hi chahiye hoti hai." 💔
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why You Matter to Me</h2>
+    <div class="card">
+      <ul>
+        <li>Your beautiful smile</li>
+        <li>Your care and support</li>
+        <li>The memories we share</li>
+        <li>The love you give me</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>My Promise</h2>
+    <div class="card">
+      <ul>
+        <li>I will listen more</li>
+        <li>I will respect your feelings</li>
+        <li>I will communicate better</li>
+        <li>I will never take you for granted</li>
+      </ul>
+      <button onclick="forgive()">Forgive Me, Jyoti ❤️</button>
+    </div>
+  </section>
+
+  <footer>
+    Made with love & honesty 💖
+  </footer>
+
+  <script>
+    function forgive() {
+      alert('Thank you for giving me a chance ❤️');
+    }
+
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerText = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 500);
+  </script>
+
+</body>
+</html>
